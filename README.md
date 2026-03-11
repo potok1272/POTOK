@@ -1,2 +1,1 @@
-# POTOK
-# POTOK
+# Repo - test 7.A PRG
